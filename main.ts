@@ -347,7 +347,7 @@ function buildRow(p: P) {
     age_days: ageDays(p) ?? medianAge, age_imputed: p.listed_at === null,
     launch_usd: Math.round(launch), odds: r4(o.odds), p_logistic: r4(o.pLogistic),
     cat_rate: r4(o.catRate), sibling_rate: r4(o.features[5]), logit: r4(o.logit),
-    implied_usd: Math.round(implied),
+    implied_usd: Math.round(implied), implied_value_usd: Math.round(implied),
     range80_low_usd: Math.round(launch * rf.lo80), range80_high_usd: Math.round(launch * rf.hi80),
     range50_low_usd: Math.round(launch * rf.lo50), range50_high_usd: Math.round(launch * rf.hi50),
     range_n: rf.n, cat_multiple_launch_usd: Math.round(p.tvl_usd * catMultiple(p.category)),
